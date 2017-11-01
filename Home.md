@@ -7,4 +7,18 @@ Welcome to the hello-world wiki!
 5. `1.` ordered list  
 6. ![GitHub Logo](/images/logo.png) use `![GitHub Logo](/images/logo.png)` insert some pictures  
 7. `>` Blockquotes like   
-   > 鲁大师有云：我没说过这句话
+   > 鲁大师有云：我没说过这句话  
+8. highlight your text  
+```javascript
+function fancyAlert(arg) {
+  if(arg) {
+    $.facebox({div:'#foo'})
+  }
+}
+```  
+9. task lists  
+- [x] @mentions, #refs, [links](), **formatting**, and <del>tags</del> supported
+- [x] list syntax required (any unordered or ordered list supported)
+- [x] this is a complete item
+- [ ] this is an incomplete item  
+10. 
