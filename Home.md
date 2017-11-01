@@ -1,5 +1,10 @@
 Welcome to the hello-world wiki!
 # some markdown syntax
-1. like **bold** 加粗  
-2. *italic* 倾斜  
-3. [line to baidu](https://www.baidu.com)
+1. like **bold** use `**bold**` to make some words bold,you also can use __ to replace **.  
+2. *italic* you can use `*italic*` to write some italic.like bold,you also can use _ to replace *
+3. [line to baidu](https://www.baidu.com)  
+4. `*` Unordered list  
+5. `1.` ordered list  
+6. ![GitHub Logo](/images/logo.png) use `![GitHub Logo](/images/logo.png)` insert some pictures  
+7. `>` Blockquotes like   
+   > 鲁大师有云：我没说过这句话
